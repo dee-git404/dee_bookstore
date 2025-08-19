@@ -1,0 +1,11 @@
+{
+ "db_name": "_c03993ecd762c348",
+ "db_password": "WzShfkUArNtLU6V3",
+ "db_type": "mariadb",
+ "db_user": "_c03993ecd762c348",
+ "mail_server": "smtp.mailtrap.io",
+ "mail_login": "6bb4504ae9ba00",
+ "mail_password": "4c66b374198598",
+ "mail_port": "2525",
+ "auto_email_id": "dee@localsetup.com"
+}

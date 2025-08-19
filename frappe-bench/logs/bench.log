@@ -1,0 +1,149 @@
+2025-08-07 09:47:19,625 DEBUG cd frappe-bench && python3 -m venv env
+2025-08-07 09:47:25,253 DEBUG cd frappe-bench && /home/firefall/bench_projects/dee_books/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-07 09:47:33,944 DEBUG cd frappe-bench && /home/firefall/bench_projects/dee_books/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-07 09:47:36,912 LOG Getting frappe
+2025-08-07 09:47:36,913 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git  --depth 1 --origin upstream
+2025-08-07 09:48:08,339 LOG Installing frappe
+2025-08-07 09:48:08,343 DEBUG cd /home/firefall/bench_projects/dee_books/frappe-bench && /home/firefall/bench_projects/dee_books/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/firefall/bench_projects/dee_books/frappe-bench/apps/frappe 
+2025-08-07 09:50:23,650 DEBUG cd /home/firefall/bench_projects/dee_books/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-07 09:50:47,937 DEBUG cd frappe-bench && bench build
+2025-08-07 09:50:48,163 INFO /home/firefall/.local/bin/bench build
+2025-08-07 09:51:32,522 LOG setting up backups
+2025-08-07 09:51:32,568 LOG backups were set up
+2025-08-07 09:51:32,568 INFO Bench frappe-bench initialized
+2025-08-07 09:53:43,622 INFO /home/firefall/.local/bin/bench new-app star_ebook_store
+2025-08-07 09:53:43,649 LOG creating new app star_ebook_store
+2025-08-07 09:54:49,053 LOG Installing star_ebook_store
+2025-08-07 09:54:49,056 DEBUG cd /home/firefall/bench_projects/dee_books/frappe-bench && /home/firefall/bench_projects/dee_books/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/firefall/bench_projects/dee_books/frappe-bench/apps/star_ebook_store 
+2025-08-07 09:54:53,487 DEBUG bench build --app star_ebook_store
+2025-08-07 09:54:53,742 INFO /home/firefall/.local/bin/bench build --app star_ebook_store
+2025-08-07 09:55:33,215 INFO /home/firefall/.local/bin/bench new-site deebooks.localhost
+2025-08-07 09:57:35,787 INFO /home/firefall/.local/bin/bench --site deebooks.localhost install-app star_ebook_store
+2025-08-07 09:59:56,897 INFO /home/firefall/.local/bin/bench start
+2025-08-07 09:59:57,487 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 09:59:57,506 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 09:59:57,520 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 09:59:57,533 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 10:22:27,897 INFO /home/firefall/.local/bin/bench start
+2025-08-07 10:22:28,560 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 10:22:28,577 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 10:22:28,585 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 10:22:28,588 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 10:25:32,236 INFO /home/firefall/.local/bin/bench set-config -g developer_mode true
+2025-08-07 10:25:38,472 INFO /home/firefall/.local/bin/bench start
+2025-08-07 10:25:39,051 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 10:25:39,084 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 10:25:39,086 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 10:25:39,088 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 10:40:46,588 INFO /home/firefall/.local/bin/bench start
+2025-08-07 10:40:47,212 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 10:40:47,222 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 10:40:47,224 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 10:40:47,249 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 10:52:39,801 INFO /home/firefall/.local/bin/bench start
+2025-08-07 10:52:40,400 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 10:52:40,415 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 10:52:40,441 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 10:52:40,446 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:00:09,207 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:00:09,810 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:00:09,811 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 11:00:09,814 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:00:09,820 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:09:57,284 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:09:57,866 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 11:09:57,877 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:09:57,884 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:09:57,891 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:18:07,226 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:18:07,800 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:18:07,807 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:18:07,818 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 11:18:07,828 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:25:34,628 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:25:35,176 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:25:35,179 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 11:25:35,187 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:25:35,197 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:28:17,016 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:28:17,573 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:28:17,608 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:28:17,609 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 11:28:17,637 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:50:53,054 INFO /home/firefall/.local/bin/bench start
+2025-08-07 11:50:52,816 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 11:50:52,823 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 11:50:52,831 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 11:50:52,837 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 12:00:01,688 INFO /home/firefall/.local/bin/bench --verbose --site all backup
+2025-08-07 12:05:06,147 INFO /home/firefall/.local/bin/bench start
+2025-08-07 12:05:06,700 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 12:05:06,703 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 12:05:06,704 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 12:05:06,723 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 12:18:39,172 INFO /home/firefall/.local/bin/bench start
+2025-08-07 12:18:39,805 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 12:18:39,805 INFO /home/firefall/.local/bin/bench watch
+2025-08-07 12:18:39,858 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 12:18:39,873 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 12:30:09,939 INFO /home/firefall/.local/bin/bench start
+2025-08-07 12:30:10,532 INFO /home/firefall/.local/bin/bench worker
+2025-08-07 12:30:10,550 INFO /home/firefall/.local/bin/bench schedule
+2025-08-07 12:30:10,553 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-07 12:30:10,555 INFO /home/firefall/.local/bin/bench watch
+2025-08-08 11:21:18,562 INFO /home/firefall/.local/bin/bench start
+2025-08-08 11:21:19,360 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-08 11:21:19,370 INFO /home/firefall/.local/bin/bench schedule
+2025-08-08 11:21:19,382 INFO /home/firefall/.local/bin/bench worker
+2025-08-08 11:21:19,389 INFO /home/firefall/.local/bin/bench watch
+2025-08-08 12:00:01,511 INFO /home/firefall/.local/bin/bench --verbose --site all backup
+2025-08-08 12:02:18,328 INFO /home/firefall/.local/bin/bench start
+2025-08-08 12:02:18,687 INFO /home/firefall/.local/bin/bench schedule
+2025-08-08 12:02:18,694 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-08 12:02:18,705 INFO /home/firefall/.local/bin/bench worker
+2025-08-08 12:02:18,707 INFO /home/firefall/.local/bin/bench watch
+2025-08-08 12:11:57,783 INFO /home/firefall/.local/bin/bench start
+2025-08-08 12:11:58,158 INFO /home/firefall/.local/bin/bench worker
+2025-08-08 12:11:58,161 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-08 12:11:58,162 INFO /home/firefall/.local/bin/bench schedule
+2025-08-08 12:11:58,166 INFO /home/firefall/.local/bin/bench watch
+2025-08-12 09:30:24,672 INFO /home/firefall/.local/bin/bench start
+2025-08-12 09:30:24,975 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-12 09:30:24,991 INFO /home/firefall/.local/bin/bench worker
+2025-08-12 09:30:25,001 INFO /home/firefall/.local/bin/bench watch
+2025-08-12 09:30:25,006 INFO /home/firefall/.local/bin/bench schedule
+2025-08-12 11:25:15,636 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 11:26:13,600 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 11:38:16,883 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 11:41:16,752 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:00:01,588 INFO /home/firefall/.local/bin/bench --verbose --site all backup
+2025-08-12 12:04:55,244 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:05:25,317 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:06:24,214 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:07:16,082 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:23:20,323 INFO /home/firefall/.local/bin/bench --site deebooks.localhost console
+2025-08-12 12:40:04,344 INFO /home/firefall/.local/bin/bench --site deebooks.localhost scheduler status
+2025-08-12 12:40:34,306 INFO /home/firefall/.local/bin/bench --site deebooks.localhost scheduler list
+2025-08-12 12:41:03,648 INFO /home/firefall/.local/bin/bench --site deebooks.localhost schedule list
+2025-08-12 12:41:10,959 INFO /home/firefall/.local/bin/bench --site deebooks.localhost schedule
+2025-08-12 12:41:16,561 INFO /home/firefall/.local/bin/bench --site deebooks.localhost schedule -l
+2025-08-12 12:41:27,852 INFO /home/firefall/.local/bin/bench --site deebooks.localhost schedule --list
+2025-08-12 12:41:49,826 INFO /home/firefall/.local/bin/bench schedule --help
+2025-08-12 12:42:06,349 INFO /home/firefall/.local/bin/bench scheduler --help
+2025-08-12 12:42:20,640 INFO /home/firefall/.local/bin/bench --site scheduler --help
+2025-08-12 15:28:09,015 INFO /home/firefall/.local/bin/bench get-app payments
+2025-08-12 15:28:09,886 LOG Getting payments
+2025-08-12 15:28:09,886 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git  --depth 1 --origin upstream
+2025-08-12 15:28:09,376 LOG Installing payments
+2025-08-12 15:28:09,376 DEBUG cd /home/firefall/bench_projects/dee_books/frappe-bench && /home/firefall/bench_projects/dee_books/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/firefall/bench_projects/dee_books/frappe-bench/apps/payments 
+2025-08-12 15:28:25,776 DEBUG bench build --app payments
+2025-08-12 15:28:26,076 INFO /home/firefall/.local/bin/bench build --app payments
+2025-08-12 15:28:59,879 INFO /home/firefall/.local/bin/bench --site deebooks.localhost install-app payments
+2025-08-12 15:30:42,629 INFO /home/firefall/.local/bin/bench --site deebooks.localhost list apps
+2025-08-12 15:30:53,595 INFO /home/firefall/.local/bin/bench --site deebooks.localhost apps-list
+2025-08-12 15:31:05,658 INFO /home/firefall/.local/bin/bench --site deebooks.localhost list-apps
+2025-08-12 15:32:01,776 INFO /home/firefall/.local/bin/bench start
+2025-08-12 15:32:02,182 INFO /home/firefall/.local/bin/bench serve --port 8000
+2025-08-12 15:32:02,190 INFO /home/firefall/.local/bin/bench watch
+2025-08-12 15:32:02,191 INFO /home/firefall/.local/bin/bench worker
+2025-08-12 15:32:02,206 INFO /home/firefall/.local/bin/bench schedule

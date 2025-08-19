@@ -1,0 +1,3 @@
+frappe
+payments
+star_ebook_store
